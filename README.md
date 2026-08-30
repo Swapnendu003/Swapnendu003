@@ -59,21 +59,18 @@ My repos below have the rest of what I've been building and shipping — this is
 
 <div align="center">
 
+<img src="./assets/stats-card.svg" width="100%" alt="live github stats"/>
+
+<br/><br/>
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Swapnendu003/Swapnendu003/output/github-contribution-grid-snake-dark.svg" />
   <img alt="contribution snake" src="https://raw.githubusercontent.com/Swapnendu003/Swapnendu003/output/github-contribution-grid-snake.svg" width="100%"/>
 </picture>
 
-<br/><br/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=swapnendu003&theme=tokyo-night&hide_border=true&area=true" width="100%"/>
-
-<br/><br/>
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=swapnendu003&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=swapnendu003&layout=compact&theme=tokyonight&hide_border=true" />
-
 </div>
+
+<sub>both refresh automatically — the stats card pulls live from the GitHub API on every push, the snake eats the latest contribution graph daily.</sub>
 
 <br/>
 
