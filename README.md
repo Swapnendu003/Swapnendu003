@@ -7,7 +7,7 @@
 <a href="https://swapnendu.tech"><img src="https://img.shields.io/badge/portfolio-swapnendu.tech-0f172a?style=for-the-badge&logo=vercel&logoColor=38bdf8" /></a>
 <a href="https://linkedin.com/in/swapnendu-banerjee-36ba06219"><img src="https://img.shields.io/badge/linkedin-connect-0f172a?style=for-the-badge&logo=linkedin&logoColor=38bdf8" /></a>
 <a href="mailto:swaps.b003@gmail.com"><img src="https://img.shields.io/badge/email-say%20hi-0f172a?style=for-the-badge&logo=gmail&logoColor=38bdf8" /></a>
-<a href="https://tokki.in"><img src="https://img.shields.io/badge/tokki.in-founder-0f172a?style=for-the-badge&logo=shopify&logoColor=38bdf8" /></a>
+<a href="https://tokki.in"><img src="https://img.shields.io/badge/tokki.in-building-0f172a?style=for-the-badge&logo=shopify&logoColor=38bdf8" /></a>
 
 </div>
 
@@ -24,10 +24,18 @@ into:        distributed systems, AI agents, NIFTY charts at 9:15 AM
 ### `}`
 
 <br/>
+<img src="./assets/divider.svg" width="100%"/>
+
+<sub>`01` — who I am</sub>
 
 ## who I am
 
-Backend and AI-systems engineer out of Kolkata. By day I work on infrastructure for AI agents at Better. Outside of that, I'm the co-founder and CEO of **Tokki**.
+Backend and AI-systems engineer out of Kolkata. By day I work on infrastructure for AI agents at Better. Outside of that, I'm building **Tokki**.
+
+<br/>
+<img src="./assets/divider.svg" width="100%"/>
+
+<sub>`02` — currently building</sub>
 
 ## 🎙️ Tokki
 
@@ -38,6 +46,9 @@ The thing I actually spend my nights and weekends on. Tokki verifies Cash-on-Del
 My repos below have the rest of what I've been building and shipping — this is just the intro.
 
 <br/>
+<img src="./assets/divider.svg" width="100%"/>
+
+<sub>`03` — stack</sub>
 
 ## stack
 
@@ -54,6 +65,9 @@ My repos below have the rest of what I've been building and shipping — this is
 </div>
 
 <br/>
+<img src="./assets/divider.svg" width="100%"/>
+
+<sub>`04` — live from GitHub</sub>
 
 ## live from GitHub
 
