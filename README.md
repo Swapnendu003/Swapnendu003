@@ -1,31 +1,159 @@
-![logo](https://github.com/Swapnendu003/Swapnendu003/blob/main/Black%20and%20Blue%20Modern%20Virtual%20Technology%20Banner.png)
-<h1 align="center">Hi 👋, I'm Swapnendu Banerjee</h1>
-<h3 align="center">A passionate backend developer from India</h3>
-<img width="400" align="right" src="https://camo.githubusercontent.com/40165a147c3dcea0fa1db780bb533fc5f98546ccfb9d5d05ddb2f429277f5348/68747470733a2f2f616e616c7974696373696e6469616d61672e636f6d2f77702d636f6e74656e742f75706c6f6164732f323031382f31322f646576656c6f7065722d6472696262626c652e676966">
+<div align="center">
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=swapnendu003&label=Profile%20views&color=0e75b6&style=flat" alt="swapnendu003" /> </p>
+<img src="./assets/hero-banner.svg" width="100%" alt="terminal banner"/>
 
-- 🌱 I’m currently learning **Express.js and Mongoose**
+<br/><br/>
 
-- 💬 Ask me about **HTML, CSS, BOOTSTRAP, Javascript**
+<a href="https://swapnendu.tech"><img src="https://img.shields.io/badge/portfolio-swapnendu.tech-0f172a?style=for-the-badge&logo=vercel&logoColor=38bdf8" /></a>
+<a href="https://linkedin.com/in/swapnendu-banerjee-36ba06219"><img src="https://img.shields.io/badge/linkedin-connect-0f172a?style=for-the-badge&logo=linkedin&logoColor=38bdf8" /></a>
+<a href="mailto:swaps.b003@gmail.com"><img src="https://img.shields.io/badge/email-say%20hi-0f172a?style=for-the-badge&logo=gmail&logoColor=38bdf8" /></a>
+<a href="https://tokki.in"><img src="https://img.shields.io/badge/tokki.in-founder-0f172a?style=for-the-badge&logo=shopify&logoColor=38bdf8" /></a>
 
-- 📫 How to reach me **swaps.b003@gmail.com**
+</div>
 
-- ⚡ Fun fact **I am a motor mouth**
+<br/>
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/https://www.linkedin.com/in/swapnendu-banerjee-36ba06219" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="https://www.linkedin.com/in/swapnendu-banerjee-36ba06219" height="30" width="40" /></a>
-<a href="https://instagram.com/https://www.instagram.com/swapno_banerjee/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="https://www.instagram.com/swapno_banerjee/" height="30" width="40" /></a>
-<a href="https://www.hackerrank.com/https://www.hackerrank.com/swaps_b003?hr_r=1" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/hackerrank.svg" alt="https://www.hackerrank.com/swaps_b003?hr_r=1" height="30" width="40" /></a>
-<a href="https://auth.geeksforgeeks.org/user/https://auth.geeksforgeeks.org/user/swaps5958/?utm_source=geeksforgeeks&utm_medium=my_profile&utm_campaign=auth_user" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/geeks-for-geeks.svg" alt="https://auth.geeksforgeeks.org/user/swaps5958/?utm_source=geeksforgeeks&utm_medium=my_profile&utm_campaign=auth_user" height="30" width="40" /></a>
-</p>
+### `const swapnendu = {`
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://expressjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://postman.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> </p>
+```yaml
+role:        Associate Software Engineer @ Better
+building:
+  - Operate      — self-hosted AI SRE platform (Go, agent orchestration, RCA pipeline)
+  - Tokki        — AI voice + COD verification for Shopify D2C merchants (founder/CEO)
+past:         GSoC @ Keploy · DevRelSquad · PGAGI Consultancy
+stack:        [Go, TypeScript, Next.js, Python]
+into:         distributed systems, AI agents that actually fix things, NIFTY charts at 9:15 AM
+```
+### `}`
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=swapnendu003&show_icons=true&locale=en&layout=compact" alt="swapnendu003" /></p>
+<br/>
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=swapnendu003&show_icons=true&locale=en" alt="swapnendu003" /></p>
+## how Operate actually works
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=swapnendu003&" alt="swapnendu003" /></p>
+The part of my day job I'd talk about at a party — four agents, one pipeline, from a silent failure to a PR someone can review and merge.
+
+<div align="center">
+<img src="./assets/pipeline.svg" width="100%" alt="4-agent RCA pipeline: Context, Root Cause, Verification, Resolution"/>
+</div>
+
+I own the Go backend for orchestration, the connectors that pull evidence from logs/repos/infra, and the human-in-the-loop PR flow that ships through Slack and Microsoft Teams.
+
+<br/>
+
+## what I'm building
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+**🩺 Operate** <sub>@ Better</sub>
+Self-hosted AI SRE — watches production, investigates silent failures on its own, opens fix PRs with human approval. Backend + agent orchestration is mine.
+
+</td>
+<td width="50%" valign="top">
+
+**🎙️ Tokki**
+AI voice + COD verification layer for Shopify D2C brands in India, cutting fake and undelivered COD orders. Co-founder & CEO.
+[tokki.in →](https://tokki.in)
+
+</td>
+</tr>
+</table>
+
+<br/>
+
+## stack
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=go,ts,js,py,java,c&theme=dark" />
+<br/>
+<img src="https://skillicons.dev/icons?i=nextjs,react,nodejs,express,fastapi,flask,tailwind&theme=dark" />
+<br/>
+<img src="https://skillicons.dev/icons?i=docker,azure,aws,vercel,nginx,git,postman&theme=dark" />
+<br/>
+<img src="https://skillicons.dev/icons?i=mongodb,postgres,redis,mysql,prisma&theme=dark" />
+
+</div>
+
+<br/>
+
+## shipped
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+**MogojAstro** — `Next.js` `OpenAI API` `Framer Motion`
+AI micro-learning platform generating personalized web-dev paths, gamified Bento-grid UI, quizzes + flashcards.
+
+</td>
+<td width="50%" valign="top">
+
+**RCCIIT Exam Portal** — `Express.js` `MySQL` `Nginx` `PM2`
+Digitized exam-fee collection for 600+ students, 500 concurrent requests, Razorpay webhook verification.
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+**MedAid Disha** — `React` `Azure Cognitive Services` `Twilio`
+Mental-health chatbot in 102 languages, with sentiment-triggered automated support calls.
+
+</td>
+<td width="50%" valign="top">
+
+**Wedera** — `Next.js` `DaisyUI` `Firebase`
+Full-stack wedding vendor marketplace with real-time booking data.
+
+</td>
+</tr>
+</table>
+
+<br/>
+
+## live from GitHub
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Swapnendu003/Swapnendu003/output/github-contribution-grid-snake-dark.svg" />
+  <img alt="contribution snake" src="https://raw.githubusercontent.com/Swapnendu003/Swapnendu003/output/github-contribution-grid-snake.svg" width="100%"/>
+</picture>
+
+<br/><br/>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=swapnendu003&theme=tokyo-night&hide_border=true&area=true" width="100%"/>
+
+<br/><br/>
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=swapnendu003&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=swapnendu003&layout=compact&theme=tokyonight&hide_border=true" />
+
+<br/><br/>
+
+<img src="https://github-profile-trophy.vercel.app/?username=swapnendu003&theme=darkhub&no-frame=true&row=1&column=6" />
+
+</div>
+
+<br/>
+
+## milestones
+
+- 🥇 Open Innovation Track Winner — StatusCode 2 Hackathon (IIIT Kalyani), 500+ hackers
+- 🥉 2nd Runner-Up, Smart Bengal Hackathon 2025 — VaniSetu, 11-language AI engine for SDG-8
+- 🎖️ Best Solution Award, Smart Bengal 2023 — Govt. of WB, AI rural healthcare platform
+- 🥈 1st Runner-Up, LaunchX (Jadavpur University) · winner, *Mind's Eye* (TechTrix)
+- 🔟 Top 10 teams, Hack4Bengal 3.0
+- 🌐 Former Microsoft Learn Student Ambassador — 15+ Azure/OpenAI sessions, 200+ students
+- 🧑‍💻 Co-founder, NoobCode — 1000+ member dev community
+- 🏛️ Web Dev Lead, GDG on Campus RCCIIT · Convenor, RCCTechz
+
+<br/>
+
+<div align="center">
+
+**swaps.b003@gmail.com** · **[swapnendu.tech](https://swapnendu.tech)** · **[LinkedIn](https://linkedin.com/in/swapnendu-banerjee-36ba06219)**
+
+</div>
