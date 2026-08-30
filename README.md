@@ -17,48 +17,25 @@
 
 ```yaml
 role:        Associate Software Engineer @ Better
-building:
-  - Operate      — self-hosted AI SRE platform (Go, agent orchestration, RCA pipeline)
-  - Tokki        — AI voice + COD verification for Shopify D2C merchants (founder/CEO)
-past:         GSoC @ Keploy · DevRelSquad · PGAGI Consultancy
-stack:        [Go, TypeScript, Next.js, Python]
-into:         distributed systems, AI agents that actually fix things, NIFTY charts at 9:15 AM
+building:    Tokki — AI voice + COD verification for Shopify D2C merchants
+stack:       [Go, TypeScript, Next.js, Python]
+into:        distributed systems, AI agents, NIFTY charts at 9:15 AM
 ```
 ### `}`
 
 <br/>
 
-## how Operate actually works
+## who I am
 
-The part of my day job I'd talk about at a party — four agents, one pipeline, from a silent failure to a PR someone can review and merge.
+Backend and AI-systems engineer out of Kolkata. By day I work on infrastructure for AI agents at Better. Outside of that, I'm the co-founder and CEO of **Tokki**.
 
-<div align="center">
-<img src="./assets/pipeline.svg" width="100%" alt="4-agent RCA pipeline: Context, Root Cause, Verification, Resolution"/>
-</div>
+## 🎙️ Tokki
 
-I own the Go backend for orchestration, the connectors that pull evidence from logs/repos/infra, and the human-in-the-loop PR flow that ships through Slack and Microsoft Teams.
+The thing I actually spend my nights and weekends on. Tokki verifies Cash-on-Delivery orders for Shopify D2C merchants in India with automated AI voice calls — cutting down on fake and undelivered COD orders, which quietly eat margins for most D2C brands here. It's the project I'm building end-to-end: product, backend, and the business side of getting merchants onboarded.
 
-<br/>
-
-## what I'm building
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-**🩺 Operate** <sub>@ Better</sub>
-Self-hosted AI SRE — watches production, investigates silent failures on its own, opens fix PRs with human approval. Backend + agent orchestration is mine.
-
-</td>
-<td width="50%" valign="top">
-
-**🎙️ Tokki**
-AI voice + COD verification layer for Shopify D2C brands in India, cutting fake and undelivered COD orders. Co-founder & CEO.
 [tokki.in →](https://tokki.in)
 
-</td>
-</tr>
-</table>
+My repos below have the rest of what I've been building and shipping — this is just the intro.
 
 <br/>
 
@@ -75,41 +52,6 @@ AI voice + COD verification layer for Shopify D2C brands in India, cutting fake 
 <img src="https://skillicons.dev/icons?i=mongodb,postgres,redis,mysql,prisma&theme=dark" />
 
 </div>
-
-<br/>
-
-## shipped
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-**MogojAstro** — `Next.js` `OpenAI API` `Framer Motion`
-AI micro-learning platform generating personalized web-dev paths, gamified Bento-grid UI, quizzes + flashcards.
-
-</td>
-<td width="50%" valign="top">
-
-**RCCIIT Exam Portal** — `Express.js` `MySQL` `Nginx` `PM2`
-Digitized exam-fee collection for 600+ students, 500 concurrent requests, Razorpay webhook verification.
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-**MedAid Disha** — `React` `Azure Cognitive Services` `Twilio`
-Mental-health chatbot in 102 languages, with sentiment-triggered automated support calls.
-
-</td>
-<td width="50%" valign="top">
-
-**Wedera** — `Next.js` `DaisyUI` `Firebase`
-Full-stack wedding vendor marketplace with real-time booking data.
-
-</td>
-</tr>
-</table>
 
 <br/>
 
@@ -131,24 +73,7 @@ Full-stack wedding vendor marketplace with real-time booking data.
 <img height="165" src="https://github-readme-stats.vercel.app/api?username=swapnendu003&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
 <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=swapnendu003&layout=compact&theme=tokyonight&hide_border=true" />
 
-<br/><br/>
-
-<img src="https://github-profile-trophy.vercel.app/?username=swapnendu003&theme=darkhub&no-frame=true&row=1&column=6" />
-
 </div>
-
-<br/>
-
-## milestones
-
-- 🥇 Open Innovation Track Winner — StatusCode 2 Hackathon (IIIT Kalyani), 500+ hackers
-- 🥉 2nd Runner-Up, Smart Bengal Hackathon 2025 — VaniSetu, 11-language AI engine for SDG-8
-- 🎖️ Best Solution Award, Smart Bengal 2023 — Govt. of WB, AI rural healthcare platform
-- 🥈 1st Runner-Up, LaunchX (Jadavpur University) · winner, *Mind's Eye* (TechTrix)
-- 🔟 Top 10 teams, Hack4Bengal 3.0
-- 🌐 Former Microsoft Learn Student Ambassador — 15+ Azure/OpenAI sessions, 200+ students
-- 🧑‍💻 Co-founder, NoobCode — 1000+ member dev community
-- 🏛️ Web Dev Lead, GDG on Campus RCCIIT · Convenor, RCCTechz
 
 <br/>
 
